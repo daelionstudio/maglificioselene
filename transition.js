@@ -73,7 +73,7 @@
     clearTimeout(arrivalTimer);
     root.classList.remove("page-arriving");
     root.classList.add("page-transition-active", "page-leaving");
-    navigationTimer = setTimeout(() => location.assign(destination.href), 520);
+    navigationTimer = setTimeout(() => location.assign(destination.href), 750);
   });
 
   // Back/forward cache must never restore a page with the cover still in place.
