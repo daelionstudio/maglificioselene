@@ -21,7 +21,7 @@ body {
   color: var(--ink);
   background: var(--paper);
   font-family: var(--sans);
-  font-size: 16px;
+  font-size: 14.4px;
   line-height: 1.65;
 }
 body.modal-open {
@@ -72,7 +72,7 @@ h2 {
   letter-spacing: -0.055em;
 }
 h2 {
-  font-size: clamp(42px, 4.7vw, 72px);
+  font-size: clamp(37.8px, 4.23vw, 64.8px);
 }
 em {
   font-weight: 400;
@@ -81,7 +81,7 @@ p + p {
   margin-top: 20px;
 }
 .eyebrow {
-  font-size: 12px;
+  font-size: 10.8px;
   line-height: 1.6;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -96,12 +96,12 @@ p + p {
   gap: 40px;
   border-bottom: 1px solid var(--ink);
   padding: 10px 0;
-  font-size: 14px;
+  font-size: 12.6px;
   font-weight: 500;
   line-height: 1.6;
 }
 .text-link span:not(.sr-only) {
-  font-size: 23px;
+  font-size: 20.7px;
   font-weight: 400;
 }
 .text-link:hover {
@@ -114,7 +114,7 @@ p + p {
   align-items: center;
   justify-content: space-between;
   gap: 34px;
-  font-size: 14px;
+  font-size: 12.6px;
   line-height: 1.5;
   transition:
     background 0.2s,
@@ -135,7 +135,7 @@ p + p {
   background: white;
 }
 .button-icon {
-  font-size: 23px;
+  font-size: 20.7px;
   font-weight: 300;
   line-height: 1;
 }
@@ -188,14 +188,14 @@ p + p {
 }
 .brand > span {
   font-family: var(--serif);
-  font-size: 32px;
+  font-size: 28.8px;
   line-height: 1.05;
   letter-spacing: 0.15em;
 }
 .brand small {
   font-family: var(--sans);
   display: block;
-  font-size: 8px;
+  font-size: 7.2px;
   letter-spacing: 0.17em;
   margin-top: 8px;
 }
@@ -203,7 +203,7 @@ p + p {
   display: flex;
   gap: 30px;
   align-items: center;
-  font-size: 13px;
+  font-size: 11.7px;
 }
 .header nav a {
   position: relative;
@@ -242,7 +242,7 @@ p + p {
   position: relative;
 }
 .hero .eyebrow {
-  font-size: 11px;
+  font-size: 9.9px;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -254,13 +254,13 @@ p + p {
   background: var(--ink);
 }
 h1 {
-  font-size: clamp(64px, 6.6vw, 104px);
+  font-size: clamp(57.6px, 5.94vw, 93.6px);
   position: relative;
   z-index: 2;
   white-space: nowrap;
 }
 .hero-description {
-  font-size: 17px;
+  font-size: 15.3px;
   line-height: 1.65;
   margin-top: 28px;
   color: var(--muted);
@@ -272,7 +272,7 @@ h1 {
   display: flex;
   align-items: center;
   gap: 13px;
-  font-size: 12px;
+  font-size: 10.8px;
   margin-top: auto;
   padding-top: 30px;
 }
@@ -314,7 +314,7 @@ h1 {
   left: 32px;
   right: 32px;
   z-index: 1;
-  font-size: 11px;
+  font-size: 9.9px;
   letter-spacing: 0.15em;
   color: white;
   display: flex;
@@ -322,7 +322,7 @@ h1 {
   gap: 15px;
 }
 .hero-image figcaption > span {
-  font-size: 10px;
+  font-size: 9px;
   letter-spacing: 0.02em;
 }
 .hero-seal {
@@ -341,7 +341,7 @@ h1 {
   gap: 8px;
 }
 .hero-seal span {
-  font-size: 8px;
+  font-size: 7.2px;
   letter-spacing: 0.15em;
 }
 .hero-seal svg {
@@ -358,12 +358,12 @@ h1 {
   gap: 20px;
   padding: 24px var(--pad);
   border-bottom: 1px solid var(--line);
-  font-size: 12px;
+  font-size: 10.8px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 .asterisk {
-  font-size: 22px;
+  font-size: 19.8px;
   font-weight: 300;
   color: #83969c;
 }
@@ -376,7 +376,7 @@ h1 {
 }
 .year-mark {
   font-family: var(--serif);
-  font-size: 95px;
+  font-size: 85.5px;
   line-height: 1;
   letter-spacing: -0.06em;
   margin-top: 60px;
@@ -386,7 +386,7 @@ h1 {
   display: block;
   margin-top: 13px;
   font-family: var(--sans);
-  font-size: 10px;
+  font-size: 9px;
   line-height: 1.6;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -399,7 +399,7 @@ h1 {
 }
 .story-copy .lead {
   font-family: var(--serif);
-  font-size: 27px;
+  font-size: 24.3px;
   color: var(--ink);
   line-height: 1.35;
   letter-spacing: -0.02em;
@@ -422,7 +422,7 @@ h1 {
 .section-heading > p {
   max-width: 350px;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 13.5px;
 }
 .service-list {
   display: grid;
@@ -434,18 +434,18 @@ h1 {
   padding-top: 25px;
 }
 .service-label {
-  font-size: 11px;
+  font-size: 9.9px;
   letter-spacing: 0.14em;
 }
 .service :is(h2, h3) {
   font-family: var(--serif);
-  font-size: 32px;
+  font-size: 28.8px;
   line-height: 1.15;
   letter-spacing: -0.035em;
   margin: 28px 0 22px;
 }
 .service p {
-  font-size: 15px;
+  font-size: 13.5px;
   color: var(--muted);
   max-width: 320px;
 }
@@ -459,7 +459,7 @@ h1 {
   gap: 20px;
 }
 .service-note > span {
-  font-size: 14px;
+  font-size: 12.6px;
 }
 .service-note .text-link {
   border: 0;
@@ -495,7 +495,7 @@ h1 {
   bottom: 50px;
   left: var(--pad);
   font-family: var(--serif);
-  font-size: clamp(25px, 2.8vw, 42px);
+  font-size: clamp(22.5px, 2.52vw, 37.8px);
   line-height: 1.2;
   letter-spacing: -0.025em;
 }
@@ -504,7 +504,7 @@ h1 {
   z-index: 1;
   left: var(--pad);
   top: 25px;
-  font-size: 10px;
+  font-size: 9px;
   letter-spacing: 0.06em;
   color: white;
 }
@@ -512,10 +512,10 @@ h1 {
   padding: 85px var(--pad) 75px 65px;
 }
 .craft-copy h2 {
-  font-size: clamp(40px, 4.2vw, 64px);
+  font-size: clamp(36px, 3.78vw, 57.6px);
 }
 .craft-intro {
-  font-size: 15px;
+  font-size: 13.5px;
   color: #c3ced1;
   margin-top: 28px;
 }
@@ -536,14 +536,14 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 15px;
+  font-size: 13.5px;
   gap: 20px;
 }
 .process summary::-webkit-details-marker {
   display: none;
 }
 .process summary > span {
-  font-size: 24px;
+  font-size: 21.6px;
   line-height: 1;
   transition: transform 0.2s;
 }
@@ -551,7 +551,7 @@ h1 {
   transform: rotate(45deg);
 }
 .process details p {
-  font-size: 14px;
+  font-size: 12.6px;
   color: #c3ced1;
   padding: 0 24px 23px 0;
   line-height: 1.7;
@@ -600,14 +600,14 @@ h1 {
   justify-content: space-between;
   border-top: 1px solid var(--line);
   margin-top: 15px;
-  font-size: 14px;
+  font-size: 12.6px;
   align-items: center;
 }
 .gallery-item > span > span {
-  font-size: 23px;
+  font-size: 20.7px;
 }
 .gallery-note {
-  font-size: 12px;
+  font-size: 10.8px;
   color: var(--muted);
   margin-top: 30px;
   max-width: 650px;
@@ -619,12 +619,12 @@ h1 {
   gap: 8%;
   align-items: center;
 }
-.outlet h2 {
-  font-size: clamp(42px, 4.3vw, 65px);
+.outlet h1 {
+  font-size: clamp(37.8px, 3.87vw, 58.5px);
 }
 .outlet-copy > p:not(.eyebrow) {
   color: var(--muted);
-  font-size: 15px;
+  font-size: 13.5px;
   margin-top: 28px;
   max-width: 465px;
 }
@@ -638,7 +638,7 @@ h1 {
   max-width: 460px;
 }
 .opening :is(h2, h3) {
-  font-size: 14px;
+  font-size: 12.6px;
   font-weight: 600;
 }
 .opening dl {
@@ -648,7 +648,7 @@ h1 {
   display: flex;
   justify-content: space-between;
   gap: 20px;
-  font-size: 14px;
+  font-size: 12.6px;
   border-top: 1px solid var(--line);
   padding: 9px 0;
 }
@@ -657,7 +657,7 @@ h1 {
   text-align: right;
 }
 .opening > p {
-  font-size: 12px;
+  font-size: 10.8px;
   color: var(--muted);
   max-width: 370px;
 }
@@ -669,7 +669,7 @@ h1 {
   margin-top: 27px;
 }
 .outlet-actions .text-link {
-  font-size: 12px;
+  font-size: 10.8px;
 }
 .outlet-image {
   position: relative;
@@ -695,7 +695,7 @@ h1 {
   right: 25px;
   font-family: var(--serif);
   font-style: italic;
-  font-size: 25px;
+  font-size: 22.5px;
   line-height: 1.2;
   color: white;
 }
@@ -704,7 +704,7 @@ h1 {
   margin-top: 13px;
   font-family: var(--sans);
   font-style: normal;
-  font-size: 10px;
+  font-size: 9px;
   line-height: 1.6;
 }
 .contact {
@@ -717,8 +717,8 @@ h1 {
   justify-content: space-between;
   gap: 40px;
 }
-.contact h2 {
-  font-size: clamp(42px, 4.7vw, 70px);
+.contact h1 {
+  font-size: clamp(37.8px, 4.23vw, 63px);
 }
 .contact-top > .button {
   min-width: 200px;
@@ -733,7 +733,7 @@ h1 {
   border-top: 1px solid #61747d;
 }
 .contact-grid :is(h2, h3) {
-  font-size: 11px;
+  font-size: 9.9px;
   letter-spacing: 0.13em;
   text-transform: uppercase;
   margin-bottom: 24px;
@@ -741,7 +741,7 @@ h1 {
 }
 .contact-grid p,
 .contact-grid a {
-  font-size: 14px;
+  font-size: 12.6px;
 }
 .contact-grid a {
   display: block;
@@ -756,7 +756,7 @@ h1 {
 }
 .contact-grid .contact-phone {
   font-family: var(--serif);
-  font-size: 26px;
+  font-size: 23.4px;
   letter-spacing: -0.02em;
   text-decoration: none;
   margin-top: -3px;
@@ -768,7 +768,7 @@ h1 {
 }
 .footer-brand {
   font-family: var(--serif);
-  font-size: clamp(75px, 15.2vw, 230px);
+  font-size: clamp(67.5px, 13.68vw, 207px);
   letter-spacing: 0.075em;
   line-height: 1;
   text-align: center;
@@ -776,7 +776,7 @@ h1 {
 }
 .footer-brand > span {
   font-family: var(--sans);
-  font-size: 10px;
+  font-size: 9px;
   letter-spacing: 0.22em;
   display: block;
   margin-top: 20px;
@@ -791,14 +791,14 @@ h1 {
   padding-top: 25px;
 }
 .footer-bottom p {
-  font-size: 10px;
+  font-size: 9px;
   line-height: 1.8;
   color: var(--muted);
 }
 .footer-bottom > div {
   display: flex;
   gap: 25px;
-  font-size: 11px;
+  font-size: 9.9px;
 }
 .footer-bottom a:hover {
   text-decoration: underline;
@@ -828,19 +828,19 @@ h1 {
   gap: 15px;
   background: none;
   border: 0;
-  font-size: 13px;
+  font-size: 11.7px;
   padding: 5px;
 }
 .lightbox-close span {
-  font-size: 25px;
+  font-size: 22.5px;
 }
 .lightbox > p {
   text-align: center;
-  font-size: 14px;
+  font-size: 12.6px;
   margin-top: 16px;
 }
 .lightbox .lightbox-credit {
-  font-size: 11px;
+  font-size: 9.9px;
   color: #c3ced1;
   margin-top: 4px;
 }
@@ -850,13 +850,13 @@ h1 {
   padding: 80px 28px 100px;
 }
 .legal-main h1 {
-  font-size: clamp(44px, 6vw, 70px);
+  font-size: clamp(39.6px, 5.4vw, 63px);
   white-space: normal;
   margin-bottom: 35px;
 }
 .legal-main h2 {
   font-family: var(--sans);
-  font-size: 22px;
+  font-size: 19.8px;
   letter-spacing: 0;
   line-height: 1.3;
   margin: 40px 0 15px;
@@ -864,7 +864,7 @@ h1 {
 .legal-main p,
 .legal-main li {
   color: var(--muted);
-  font-size: 16px;
+  font-size: 14.4px;
 }
 .legal-main a {
   text-decoration: underline;
@@ -877,12 +877,12 @@ h1 {
   margin: 14px 0;
 }
 .legal-main .eyebrow {
-  font-size: 12px;
+  font-size: 10.8px;
 }
 .legal-main .back-home {
   display: inline-block;
   margin-bottom: 50px;
-  font-size: 14px;
+  font-size: 12.6px;
 }
 @media (min-width: 1600px) {
   .hero-copy {
@@ -901,10 +901,10 @@ h1 {
 @media (max-width: 1100px) {
   .header nav {
     gap: 20px;
-    font-size: 13px;
+    font-size: 11.7px;
   }
   .brand > span {
-    font-size: 28px;
+    font-size: 25.2px;
   }
   .brand-symbol {
     width: 34px;
@@ -917,10 +917,10 @@ h1 {
     padding-top: 55px;
   }
   h1 {
-    font-size: clamp(62px, 7vw, 85px);
+    font-size: clamp(55.8px, 6.3vw, 76.5px);
   }
   .hero .eyebrow {
-    font-size: 9px;
+    font-size: 8.1px;
     letter-spacing: 0.12em;
   }
   .hero-image figcaption {
@@ -962,10 +962,10 @@ h1 {
     height: 84px;
   }
   .brand > span {
-    font-size: 27px;
+    font-size: 24.3px;
   }
   .brand small {
-    font-size: 7px;
+    font-size: 6.3px;
   }
   .brand-symbol {
     width: 33px;
@@ -978,7 +978,7 @@ h1 {
     background: none;
     border: 0;
     padding: 12px 0 12px 12px;
-    font-size: 13px;
+    font-size: 11.7px;
   }
   .menu-lines {
     width: 23px;
@@ -1008,7 +1008,7 @@ h1 {
     gap: 7px;
   }
   .header nav a {
-    font-size: 14px;
+    font-size: 12.6px;
     padding: 11px 0;
     width: fit-content;
   }
@@ -1022,25 +1022,25 @@ h1 {
     padding-bottom: 25px;
   }
   .hero .eyebrow {
-    font-size: 9px;
+    font-size: 8.1px;
     max-width: 230px;
   }
   .hero .line {
     display: none;
   }
   h1 {
-    font-size: clamp(54px, 8.4vw, 70px);
+    font-size: clamp(48.6px, 7.56vw, 63px);
   }
   .hero-description {
-    font-size: 15px;
+    font-size: 13.5px;
   }
   .hero-copy > .button {
-    font-size: 12px;
+    font-size: 10.8px;
     gap: 18px;
     padding: 14px 17px;
   }
   .hero-bottom {
-    font-size: 10px;
+    font-size: 9px;
     padding-top: 40px;
   }
   .hero-seal {
@@ -1050,14 +1050,14 @@ h1 {
     height: 90px;
   }
   .hero-seal span {
-    font-size: 6px;
+    font-size: 5.4px;
   }
   .hero-seal svg {
     width: 40px;
     height: 24px;
   }
   .hero-image figcaption {
-    font-size: 9px;
+    font-size: 8.1px;
     letter-spacing: 0.08em;
     left: 18px;
     bottom: 24px;
@@ -1066,11 +1066,11 @@ h1 {
     flex-wrap: wrap;
     justify-content: center;
     gap: 10px 25px;
-    font-size: 10px;
+    font-size: 9px;
     padding: 20px 24px;
   }
   .values-band .asterisk {
-    font-size: 17px;
+    font-size: 15.3px;
   }
   .values-band .asterisk:last-of-type {
     display: none;
@@ -1082,13 +1082,13 @@ h1 {
     padding-top: 42px;
   }
   .story-copy .lead {
-    font-size: 23px;
+    font-size: 20.7px;
   }
   .story-copy p {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .year-mark {
-    font-size: 80px;
+    font-size: 72px;
   }
   .section-heading {
     gap: 35px;
@@ -1096,7 +1096,7 @@ h1 {
     margin-bottom: 45px;
   }
   .section-heading > p {
-    font-size: 14px;
+    font-size: 12.6px;
     max-width: 260px;
     padding-top: 42px;
   }
@@ -1104,10 +1104,10 @@ h1 {
     gap: 25px;
   }
   .service :is(h2, h3) {
-    font-size: 26px;
+    font-size: 23.4px;
   }
   .service p {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .service-note {
     margin-top: 40px;
@@ -1123,7 +1123,7 @@ h1 {
   }
   .craft-visual > p {
     left: 25px;
-    font-size: 28px;
+    font-size: 25.2px;
     right: 20px;
     bottom: 35px;
   }
@@ -1131,13 +1131,13 @@ h1 {
     left: 25px;
   }
   .craft-copy h2 {
-    font-size: 42px;
+    font-size: 37.8px;
   }
   .craft-intro {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .process summary {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .gallery {
     gap: 17px;
@@ -1151,18 +1151,18 @@ h1 {
   .outlet {
     grid-template-columns: 1.1fr 0.9fr;
   }
-  .outlet h2 {
-    font-size: 42px;
+  .outlet h1 {
+    font-size: 37.8px;
   }
   .opening dl > div {
-    font-size: 12px;
+    font-size: 10.8px;
   }
   .outlet-image {
     min-height: 580px;
   }
   .outlet-image figcaption {
     left: 22px;
-    font-size: 24px;
+    font-size: 21.6px;
   }
   .contact-top {
     align-items: flex-start;
@@ -1184,7 +1184,7 @@ h1 {
     gap: 18px;
   }
   .footer-bottom > div {
-    font-size: 12px;
+    font-size: 10.8px;
   }
 }
 @media (max-width: 560px) {
@@ -1207,30 +1207,30 @@ h1 {
   }
   .hero .eyebrow {
     max-width: none;
-    font-size: 9px;
+    font-size: 8.1px;
     margin-bottom: 24px;
   }
   h1 {
-    font-size: clamp(65px, 17vw, 95px);
+    font-size: clamp(58.5px, 15.3vw, 85.5px);
     line-height: 0.98;
   }
   .hero-description {
     margin-top: 24px;
-    font-size: 15px;
+    font-size: 13.5px;
   }
   .hero-description br:last-child {
     display: none;
   }
   .hero-copy > .button {
     margin-top: 26px;
-    font-size: 13px;
+    font-size: 11.7px;
     gap: 35px;
     min-height: 52px;
     padding: 14px 20px;
   }
   .hero-bottom {
     padding-top: 27px;
-    font-size: 11px;
+    font-size: 9.9px;
   }
   .hero-image {
     height: 340px;
@@ -1250,10 +1250,10 @@ h1 {
     display: flex;
     align-items: flex-end;
     gap: 15px;
-    font-size: 9px;
+    font-size: 8.1px;
   }
   .hero-image figcaption span {
-    font-size: 8px;
+    font-size: 7.2px;
     max-width: 70px;
     text-align: right;
   }
@@ -1262,7 +1262,7 @@ h1 {
     grid-template-columns: 1fr 1fr;
     gap: 11px 20px;
     text-align: center;
-    font-size: 9px;
+    font-size: 8.1px;
     letter-spacing: 0.06em;
   }
   .values-band .asterisk {
@@ -1272,21 +1272,21 @@ h1 {
     display: block;
   }
   .story h2 {
-    font-size: 46px;
+    font-size: 41.4px;
   }
   .eyebrow {
     margin-bottom: 22px;
-    font-size: 11px;
+    font-size: 9.9px;
   }
   .year-mark {
-    font-size: 70px;
+    font-size: 63px;
     margin-top: 32px;
     display: flex;
     align-items: center;
     gap: 20px;
   }
   .year-mark span {
-    font-size: 8px;
+    font-size: 7.2px;
     max-width: 130px;
     margin: 0;
   }
@@ -1294,10 +1294,10 @@ h1 {
     padding-top: 35px;
   }
   .story-copy .lead {
-    font-size: 25px;
+    font-size: 22.5px;
   }
   .story-copy p {
-    font-size: 15px;
+    font-size: 13.5px;
   }
   .story-copy .text-link {
     margin-top: 15px;
@@ -1307,12 +1307,12 @@ h1 {
     margin-bottom: 35px;
   }
   .section-heading h2 {
-    font-size: 45px;
+    font-size: 40.5px;
   }
   .section-heading > p {
     max-width: none;
     padding-top: 25px;
-    font-size: 15px;
+    font-size: 13.5px;
   }
   .service-list {
     display: block;
@@ -1322,18 +1322,18 @@ h1 {
     margin-top: 30px;
   }
   .service :is(h2, h3) {
-    font-size: 32px;
+    font-size: 28.8px;
     margin: 18px 0 15px;
   }
   .service :is(h2, h3) br {
     display: none;
   }
   .service p {
-    font-size: 15px;
+    font-size: 13.5px;
     max-width: none;
   }
   .service-label {
-    font-size: 10px;
+    font-size: 9px;
   }
   .service-note {
     flex-direction: column;
@@ -1343,10 +1343,10 @@ h1 {
     margin-top: 35px;
   }
   .service-note > span {
-    font-size: 13px;
+    font-size: 11.7px;
   }
   .service-note .text-link {
-    font-size: 13px;
+    font-size: 11.7px;
     gap: 18px;
   }
   .craft {
@@ -1363,26 +1363,26 @@ h1 {
   .craft-visual > p {
     left: 24px;
     bottom: 28px;
-    font-size: 33px;
+    font-size: 29.7px;
   }
   .craft-copy {
     padding: 58px 24px 60px;
   }
   .craft-copy h2 {
-    font-size: 48px;
+    font-size: 43.2px;
   }
   .craft-intro {
-    font-size: 15px;
+    font-size: 13.5px;
   }
   .process {
     margin-top: 28px;
   }
   .process summary {
     padding: 19px 0;
-    font-size: 15px;
+    font-size: 13.5px;
   }
   .process details p {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .gallery {
     grid-template-columns: 1fr 1fr;
@@ -1405,12 +1405,12 @@ h1 {
     height: 240px;
   }
   .gallery-item > span {
-    font-size: 13px;
+    font-size: 11.7px;
     margin-top: 10px;
     padding-top: 9px;
   }
   .gallery-note {
-    font-size: 11px;
+    font-size: 9.9px;
     margin-top: 22px;
   }
   .outlet {
@@ -1419,11 +1419,11 @@ h1 {
     align-items: stretch;
     gap: 35px;
   }
-  .outlet h2 {
-    font-size: 45px;
+  .outlet h1 {
+    font-size: 40.5px;
   }
   .opening dl > div {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .outlet-copy > p:not(.eyebrow) {
     margin-top: 24px;
@@ -1432,18 +1432,18 @@ h1 {
     min-height: 390px;
   }
   .outlet-image figcaption {
-    font-size: 27px;
+    font-size: 24.3px;
     bottom: 27px;
     left: 25px;
   }
   .outlet-image figcaption span {
-    font-size: 9px;
+    font-size: 8.1px;
   }
   .outlet-actions {
     gap: 22px;
   }
-  .contact h2 {
-    font-size: 45px;
+  .contact h1 {
+    font-size: 40.5px;
   }
   .contact-grid {
     grid-template-columns: 1fr;
@@ -1459,21 +1459,21 @@ h1 {
   }
   .contact-grid p,
   .contact-grid a {
-    font-size: 15px;
+    font-size: 13.5px;
   }
   .contact-grid .contact-phone {
-    font-size: 29px;
+    font-size: 26.1px;
   }
   .footer {
     padding-top: 40px;
   }
   .footer-brand {
-    font-size: 20vw;
+    font-size: 18vw;
     letter-spacing: 0.05em;
     padding-bottom: 30px;
   }
   .footer-brand span {
-    font-size: 8px;
+    font-size: 7.2px;
     letter-spacing: 0.13em;
     margin-top: 17px;
   }
@@ -1481,12 +1481,12 @@ h1 {
     padding-top: 20px;
   }
   .footer-bottom p {
-    font-size: 10px;
+    font-size: 9px;
   }
   .footer-bottom > div {
     gap: 20px;
     flex-wrap: wrap;
-    font-size: 11px;
+    font-size: 9.9px;
   }
   .lightbox {
     padding: 50px 15px 20px;
@@ -1498,7 +1498,7 @@ h1 {
     padding: 50px 24px 70px;
   }
   .legal-main h1 {
-    font-size: 48px;
+    font-size: 43.2px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1514,7 +1514,7 @@ h1 {
 }
 /* Comfortable reading sizes, including touch navigation. */
 .header nav {
-  font-size: 13px;
+  font-size: 11.7px;
 }
 .story-copy p:not(.lead),
 .section-heading > p,
@@ -1523,39 +1523,39 @@ h1 {
 .outlet-copy > p:not(.eyebrow),
 .contact-grid p,
 .contact-grid a {
-  font-size: 16px;
+  font-size: 14.4px;
 }
 .process details p {
-  font-size: 16px;
+  font-size: 14.4px;
 }
 .process summary,
 .text-link,
 .service-note > span {
-  font-size: 16px;
+  font-size: 14.4px;
 }
 .opening dl > div {
-  font-size: 14px;
+  font-size: 12.6px;
 }
 .footer-bottom > div {
-  font-size: 14px;
+  font-size: 12.6px;
 }
 .hero-bottom {
-  font-size: 14px;
+  font-size: 12.6px;
 }
 .hero-copy > .button,
 .outlet-actions .text-link {
-  font-size: 14px;
+  font-size: 12.6px;
 }
 .contact-grid .contact-phone {
-  font-size: 26px;
+  font-size: 23.4px;
 }
 @media (min-width: 801px) and (max-width: 1100px) {
   .header nav {
     gap: 16px;
-    font-size: 13px;
+    font-size: 11.7px;
   }
   .brand > span {
-    font-size: 26px;
+    font-size: 23.4px;
   }
   .brand-symbol {
     width: 30px;
@@ -1563,60 +1563,60 @@ h1 {
 }
 @media (max-width: 560px) {
   .hero-bottom {
-    font-size: 12px;
+    font-size: 10.8px;
   }
   .header nav a {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .hero-copy > .button {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .footer-bottom > div {
-    font-size: 12px;
+    font-size: 10.8px;
   }
   .service-note .text-link {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .outlet-actions .text-link {
-    font-size: 14px;
+    font-size: 12.6px;
   }
 }
 @media (max-width: 360px) {
   h1 {
-    font-size: 16vw;
+    font-size: 14.4vw;
   }
   .hero-copy {
     min-height: 470px;
   }
   .hero .eyebrow {
-    font-size: 8px;
+    font-size: 7.2px;
   }
   .hero-copy > .button {
     gap: 20px;
     padding: 14px 15px;
   }
   .brand > span {
-    font-size: 23px;
+    font-size: 20.7px;
   }
   .brand-symbol {
     width: 29px;
   }
   .brand small {
-    font-size: 6px;
+    font-size: 5.4px;
   }
   .menu-toggle {
-    font-size: 12px;
+    font-size: 10.8px;
     gap: 10px;
   }
-  .contact h2,
-  .outlet h2,
+  .contact h1,
+  .outlet h1,
   .section-heading h2,
   .story h2,
   .craft-copy h2 {
-    font-size: 38px;
+    font-size: 34.2px;
   }
   .year-mark {
-    font-size: 60px;
+    font-size: 54px;
   }
   .contact-grid a {
     overflow-wrap: anywhere;
@@ -1653,11 +1653,11 @@ h1 {
   flex-shrink: 0;
 }
 .brand > span {
-  font-size: 29px;
+  font-size: 26.1px;
   letter-spacing: 0.12em;
 }
 .brand small {
-  font-size: 8px;
+  font-size: 7.2px;
   letter-spacing: 0.12em;
 }
 .header nav {
@@ -1677,7 +1677,7 @@ h1 {
   padding-bottom: 45px;
 }
 .home-page h1 {
-  font-size: clamp(72px, 7.8vw, 118px);
+  font-size: clamp(64.8px, 7.02vw, 106.2px);
   line-height: 1;
   letter-spacing: -0.065em;
 }
@@ -1686,7 +1686,7 @@ h1 {
   font-style: normal;
 }
 .home-page .hero-description {
-  font-size: 16px;
+  font-size: 14.4px;
 }
 .home-page .hero-image {
   margin: 30px 30px 30px 0;
@@ -1697,12 +1697,12 @@ h1 {
   height: 100%;
 }
 .home-page .hero-image figcaption {
-  font-size: 10px;
+  font-size: 9px;
 }
 .home-page .values-band {
   text-transform: none;
   letter-spacing: 0.03em;
-  font-size: 13px;
+  font-size: 11.7px;
   border-top: 1px solid var(--line);
 }
 .home-intro {
@@ -1712,7 +1712,7 @@ h1 {
   align-items: start;
 }
 .home-intro h2 {
-  font-size: clamp(36px, 4vw, 60px);
+  font-size: clamp(32.4px, 3.6vw, 54px);
   letter-spacing: -0.045em;
   line-height: 1.13;
 }
@@ -1740,23 +1740,23 @@ h1 {
   border-left: 1px solid var(--line);
 }
 .home-directory > a > span:first-child {
-  font-size: 12px;
+  font-size: 10.8px;
   color: var(--muted);
 }
 .home-directory h2 {
-  font-size: clamp(30px, 3vw, 45px);
+  font-size: clamp(27px, 2.7vw, 40.5px);
   line-height: 1.12;
   letter-spacing: -0.035em;
   margin: 30px 0 20px;
 }
 .home-directory p {
-  font-size: 15px;
+  font-size: 13.5px;
   color: var(--muted);
   max-width: 240px;
 }
 .directory-link {
   display: inline-block;
-  font-size: 14px;
+  font-size: 12.6px;
   margin-top: 32px;
   border-bottom: 1px solid var(--ink);
   transition: color 0.2s;
@@ -1769,7 +1769,7 @@ h1 {
   padding: 24px var(--pad);
   display: flex;
   gap: 14px;
-  font-size: 12px;
+  font-size: 10.8px;
   color: var(--muted);
   border-bottom: 1px solid var(--line);
 }
@@ -1778,7 +1778,7 @@ h1 {
 }
 body:not(.home-page) main h1 {
   white-space: normal;
-  font-size: clamp(44px, 5.3vw, 80px);
+  font-size: clamp(39.6px, 4.77vw, 72px);
   line-height: 1.08;
   letter-spacing: -0.045em;
 }
@@ -1791,7 +1791,7 @@ body:not(.home-page):not(.info-page) main > .section {
   padding-top: 52px;
 }
 .storia-page .year-mark {
-  font-size: 125px;
+  font-size: 112.5px;
 }
 .servizi-page .service-list {
   display: block;
@@ -1805,7 +1805,7 @@ body:not(.home-page):not(.info-page) main > .section {
   padding: 30px 0;
 }
 .servizi-page .service :is(h2, h3) {
-  font-size: 28px;
+  font-size: 25.2px;
   margin: 0;
 }
 .servizi-page .service p {
@@ -1818,7 +1818,7 @@ body:not(.home-page):not(.info-page) main > .section {
   padding-top: 70px;
 }
 .lavorazione-page main h1 {
-  font-size: clamp(44px, 4.2vw, 64px);
+  font-size: clamp(39.6px, 3.78vw, 57.6px);
 }
 .lavorazione-page .craft-visual {
   min-height: 790px;
@@ -1850,7 +1850,7 @@ body:not(.home-page):not(.info-page) main > .section {
   justify-content: space-between;
   gap: 24px;
   font-family: var(--sans);
-  font-size: 1.125rem;
+  font-size: 1.0125rem;
   font-weight: 400;
   letter-spacing: 0;
   line-height: 1.5;
@@ -1892,7 +1892,7 @@ body:not(.home-page):not(.info-page) main > .section {
   justify-content: center;
   align-items: center;
   gap: 20px;
-  font-size: clamp(48px, 7vw, 100px);
+  font-size: clamp(43.2px, 6.3vw, 90px);
   letter-spacing: 0.1em;
   padding: 10px 0 35px;
 }
@@ -1903,7 +1903,7 @@ body:not(.home-page):not(.info-page) main > .section {
 .footer-brand > span {
   flex-basis: 100%;
   margin-top: 0;
-  font-size: 10px;
+  font-size: 9px;
   letter-spacing: 0.13em;
 }
 
@@ -1950,14 +1950,14 @@ body:not(.home-page):not(.info-page) main > .section {
 }
 .transition-mark > span:not(.transition-stitch) {
   font-family: var(--serif);
-  font-size: 35px;
+  font-size: 31.5px;
   line-height: 1;
   letter-spacing: 0.17em;
   padding-left: 0.17em;
   margin-top: 15px;
 }
 .transition-mark > small {
-  font-size: 9px;
+  font-size: 8.1px;
   letter-spacing: 0.18em;
   margin-top: 14px;
 }
@@ -2003,17 +2003,17 @@ body:not(.home-page):not(.info-page) main > .section {
 @media (max-width: 1100px) {
   .header nav {
     gap: 16px;
-    font-size: 13px;
+    font-size: 11.7px;
   }
   .brand > .sewing-machine {
     width: 52px;
     height: 42px;
   }
   .brand > span {
-    font-size: 25px;
+    font-size: 22.5px;
   }
   .brand small {
-    font-size: 7px;
+    font-size: 6.3px;
   }
   .servizi-page .service-list {
     margin-left: 15%;
@@ -2032,7 +2032,7 @@ body:not(.home-page):not(.info-page) main > .section {
     gap: 7px;
   }
   .header nav a {
-    font-size: 14px;
+    font-size: 12.6px;
   }
   .home-page .hero {
     grid-template-columns: 52% 48%;
@@ -2042,7 +2042,7 @@ body:not(.home-page):not(.info-page) main > .section {
     padding-top: 55px;
   }
   .home-page h1 {
-    font-size: clamp(60px, 8.5vw, 85px);
+    font-size: clamp(54px, 7.65vw, 76.5px);
   }
   .home-page .hero-image {
     margin: 20px 20px 20px 0;
@@ -2066,7 +2066,7 @@ body:not(.home-page):not(.info-page) main > .section {
     padding-left: 20px;
   }
   .home-directory h2 {
-    font-size: 30px;
+    font-size: 27px;
   }
   .servizi-page .service-list {
     margin-left: 0;
@@ -2075,7 +2075,7 @@ body:not(.home-page):not(.info-page) main > .section {
     grid-template-columns: 85px 1fr 1.1fr;
   }
   .servizi-page .service :is(h2, h3) {
-    font-size: 25px;
+    font-size: 22.5px;
   }
   .gallery-page .gallery-item > img {
     height: 290px;
@@ -2097,10 +2097,10 @@ body:not(.home-page):not(.info-page) main > .section {
     height: 38px;
   }
   .brand > span {
-    font-size: 24px;
+    font-size: 21.6px;
   }
   .brand small {
-    font-size: 6px;
+    font-size: 5.4px;
   }
   .home-page .hero {
     display: flex;
@@ -2111,7 +2111,7 @@ body:not(.home-page):not(.info-page) main > .section {
     min-height: 465px;
   }
   .home-page h1 {
-    font-size: clamp(64px, 18vw, 91px);
+    font-size: clamp(57.6px, 16.2vw, 81.9px);
   }
   .home-page .hero-image {
     height: 330px;
@@ -2121,19 +2121,19 @@ body:not(.home-page):not(.info-page) main > .section {
     left: 18px;
     right: 18px;
     bottom: 18px;
-    font-size: 8px;
+    font-size: 7.2px;
   }
   .home-page .hero-image figcaption span {
-    font-size: 8px;
+    font-size: 7.2px;
   }
   .home-page .values-band {
-    font-size: 10px;
+    font-size: 9px;
   }
   .home-intro {
     display: block;
   }
   .home-intro h2 {
-    font-size: 38px;
+    font-size: 34.2px;
   }
   .home-intro > div:last-child {
     padding-top: 28px;
@@ -2152,7 +2152,7 @@ body:not(.home-page):not(.info-page) main > .section {
     padding-left: 0;
   }
   .home-directory h2 {
-    font-size: 34px;
+    font-size: 30.6px;
     margin: 15px 0;
   }
   .home-directory h2 br {
@@ -2163,15 +2163,15 @@ body:not(.home-page):not(.info-page) main > .section {
   }
   .home-directory p {
     max-width: none;
-    font-size: 16px;
+    font-size: 14.4px;
   }
   .page-context {
-    font-size: 11px;
+    font-size: 9.9px;
     padding: 17px 24px;
     gap: 12px;
   }
   body:not(.home-page) main h1 {
-    font-size: 43px;
+    font-size: 38.7px;
   }
   body:not(.home-page):not(.info-page) main > .section {
     padding-top: 45px;
@@ -2181,7 +2181,7 @@ body:not(.home-page):not(.info-page) main > .section {
     padding-top: 30px;
   }
   .storia-page .year-mark {
-    font-size: 75px;
+    font-size: 67.5px;
   }
   .servizi-page .service {
     display: block;
@@ -2190,7 +2190,7 @@ body:not(.home-page):not(.info-page) main > .section {
   }
   .servizi-page .service :is(h2, h3) {
     margin: 13px 0;
-    font-size: 29px;
+    font-size: 26.1px;
   }
   .servizi-page .section-heading {
     margin-bottom: 35px;
@@ -2202,7 +2202,7 @@ body:not(.home-page):not(.info-page) main > .section {
     padding: 45px 24px 55px;
   }
   .lavorazione-page main h1 {
-    font-size: 43px;
+    font-size: 38.7px;
   }
   .gallery-page .gallery {
     grid-template-columns: 1fr 1fr;
@@ -2220,10 +2220,10 @@ body:not(.home-page):not(.info-page) main > .section {
     flex-direction: column;
     align-items: flex-start;
     gap: 14px;
-    font-size: 1rem;
+    font-size: 0.9rem;
   }
   .footer-brand {
-    font-size: 47px;
+    font-size: 42.3px;
     gap: 12px;
   }
   .footer-brand > .sewing-machine {
@@ -2231,7 +2231,7 @@ body:not(.home-page):not(.info-page) main > .section {
     height: 55px;
   }
   .footer-brand > span {
-    font-size: 8px;
+    font-size: 7.2px;
   }
 }
 @media (max-width: 360px) {
@@ -2239,17 +2239,17 @@ body:not(.home-page):not(.info-page) main > .section {
     width: 40px;
   }
   .brand > span {
-    font-size: 21px;
+    font-size: 18.9px;
   }
   .home-page h1 {
-    font-size: 18vw;
+    font-size: 16.2vw;
   }
   body:not(.home-page) main h1,
   .lavorazione-page main h1 {
-    font-size: 36px;
+    font-size: 32.4px;
   }
   .home-intro h2 {
-    font-size: 33px;
+    font-size: 29.7px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -2284,4 +2284,43 @@ body:not(.home-page):not(.info-page) main > .section {
 }
 .footer-bottom {
   padding-right: 60px;
+}
+
+/* Keep content flexible and links usable without changing the approved type scale. */
+.story > *,
+.outlet > *,
+.home-intro > *,
+.contact-grid > * {
+  min-width: 0;
+}
+.legal-main,
+.contact-grid {
+  overflow-wrap: anywhere;
+}
+.header nav a,
+.footer-bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.footer-bottom > div {
+  flex-wrap: wrap;
+  row-gap: 6px;
+}
+@media (max-width: 800px) {
+  .header nav.is-open {
+    max-height: calc(100vh - 84px);
+    max-height: calc(100dvh - 84px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+.opening :is(h2, h3),
+.contact-grid :is(h2, h3) {
+  font-family: var(--sans);
+  line-height: 1.4;
+}
+.opening :is(h2, h3) {
+  letter-spacing: 0;
 }

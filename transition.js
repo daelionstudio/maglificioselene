@@ -57,7 +57,8 @@
       return;
     if (
       !destination.pathname.endsWith(".html") &&
-      !destination.pathname.endsWith("/")
+      !destination.pathname.endsWith("/") &&
+      destination.pathname.split("/").pop().includes(".")
     )
       return;
     if (!document.querySelector(".page-transition")) return;

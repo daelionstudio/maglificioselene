@@ -4,7 +4,7 @@
   "private": true,
   "description": "Sito vetrina statico del Maglificio Selene, HTML CSS e JavaScript",
   "scripts": {
-    "dev": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "dev": "python3 scripts/serve.py",
     "check": "node --check script.js && node --check transition.js && node scripts/check_navigation.cjs && python3 scripts/check_site.py",
     "build": "python3 scripts/build.py"
   }

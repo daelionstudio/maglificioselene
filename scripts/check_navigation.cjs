@@ -43,6 +43,7 @@ function browser({ reduced = false, arriving = false } = {}) {
 }
 let b = browser();
 assert.equal(b.click('https://example.test/servizi.html'), true);
+assert.equal(browser().click('https://example.test/servizi'), true);
 assert.equal(b.classes.has('page-leaving'), true);
 assert.equal(b.navigations.length, 0, 'Navigation must wait for the cover');
 b.flush();
@@ -50,6 +51,7 @@ assert.deepEqual(b.navigations, ['https://example.test/servizi.html']);
 b.back();
 assert.equal(b.classes.has('page-leaving'), false, 'Back must restore an uncovered page');
 for (const [url, options] of [
+  ['https://example.test/styles.css', {}],
   ['mailto:info@example.test', {}],
   ['tel:+390424848462', {}],
   ['https://other.test/servizi.html', {}],
