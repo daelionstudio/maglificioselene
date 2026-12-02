@@ -4,7 +4,7 @@ const vm = require('node:vm');
 const fs = require('node:fs');
 const source = fs.readFileSync(require('node:path').join(__dirname, '../transition.js'), 'utf8');
 
-function browser({ reduced = false, arriving = false } = {}) {
+function browser({ reduced = false, arriving = false, url = 'https://example.test/index.html' } = {}) {
   const classes = new Set(arriving ? ['page-arriving'] : []);
   const events = {};
   const timers = new Map();
@@ -15,7 +15,8 @@ function browser({ reduced = false, arriving = false } = {}) {
     closest() { return this; }
     hasAttribute() { return false; }
   }
-  const location = { href: 'https://example.test/index.html', origin: 'https://example.test', pathname: '/index.html', search: '', assign: href => navigations.push(href) };
+  const current = new URL(url);
+  const location = { href: current.href, origin: current.origin, pathname: current.pathname, search: current.search, assign: href => navigations.push(href) };
   vm.runInNewContext(source, {
     URL, Element, location,
     document: {
@@ -70,3 +71,14 @@ b.click('https://example.test/spaccio.html');
 b.flush();
 assert.equal(b.navigations.length, 1, 'Rapid clicks must not schedule duplicate navigations');
 console.log('OK: transition, arrival, back cache, reduced motion, native links and rapid clicks.');
+
+b = browser({url: 'https://example.test/maglificioselene/'});
+assert.equal(b.click('servizi'), true);
+b.flush();
+assert.deepEqual(b.navigations, ['https://example.test/maglificioselene/servizi']);
+b = browser({url: 'https://example.test/maglificioselene/servizi'});
+assert.equal(b.click('./'), true);
+b.flush();
+assert.deepEqual(b.navigations, ['https://example.test/maglificioselene/']);
+assert.equal(browser({url:'https://example.test/maglificioselene/servizi'}).click('#inizio'), false);
+console.log('OK: relative page links and home keep the GitHub Pages repository prefix.');

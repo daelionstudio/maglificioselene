@@ -5,7 +5,10 @@
   "description": "Sito vetrina statico del Maglificio Selene, HTML CSS e JavaScript",
   "scripts": {
     "dev": "python3 scripts/serve.py",
-    "check": "node --check script.js && node --check transition.js && node scripts/check_navigation.cjs && python3 scripts/check_site.py",
-    "build": "python3 scripts/build.py"
+    "check": "node --check script.js && node --check transition.js && node scripts/check_navigation.cjs && node --test scripts/build.test.mjs && python3 scripts/check_site.py",
+    "build": "node scripts/build.mjs",
+    "build:github": "node scripts/build.mjs --target github",
+    "build:cloudflare": "node scripts/build.mjs --target cloudflare",
+    "dev:cloudflare": "npm run build:cloudflare && python3 scripts/serve.py --target cloudflare --directory dist --port 4174"
   }
 }

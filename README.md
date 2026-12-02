@@ -1,14 +1,26 @@
 # Maglificio Selene
 
-Rifacimento del sito aziendale in HTML, CSS e JavaScript nativi. Nessuna vendita online, dipendenza frontend o servizio a pagamento. I file possono essere serviti da qualunque hosting statico. Node è opzionale e serve soltanto per le scorciatoie npm; Python serve solo per anteprima, controlli e confezionamento.
+Sito vetrina in HTML, CSS e JavaScript nativi, senza vendita online o dipendenze frontend a pagamento.
 
-## Avvio
+Indirizzo attuale: https://daelionstudio.github.io/maglificioselene/
+
+## GitHub Pages attuale
+
+Il progetto funziona con la pubblicazione dalla radice del repository già utilizzata su GitHub Pages. CSS, script, immagini e collegamenti usano percorsi relativi: rimangono dentro `/maglificioselene/`, invece di puntare alla radice `daelionstudio.github.io/`.
+
+Le pagine sono file HTML statici. Sul sito GitHub Pages verificato sono disponibili anche tramite URL senza estensione, per esempio `/maglificioselene/servizi`. La navigazione e la sitemap usano questi indirizzi. Non servono Apache, `.htaccess`, Python o Node sul servizio di hosting. Il file `.nojekyll` evita l’elaborazione Jekyll.
+
+La pagina `404.html` usa percorsi espliciti del progetto per funzionare anche da un indirizzo inesistente annidato, per esempio `/maglificioselene/cartella/pagina-mancante`.
+
+## Anteprima fedele all’indirizzo pubblico
 
 ```sh
 npm run dev
 ```
 
-Aprire http://127.0.0.1:4173. In alternativa: `python3 scripts/serve.py`. L’anteprima gestisce gli URL senza estensione e le pagine di errore come il sito in produzione. Usare il server HTTP, non l’apertura diretta dei file.
+Aprire http://127.0.0.1:4173/maglificioselene/ . Anche http://127.0.0.1:4173/ porta a questo percorso. In alternativa: `python3 scripts/serve.py`.
+
+Il server Python è solo per lo sviluppo locale: riproduce il sottopercorso del repository e la risoluzione delle pagine HTML senza estensione. Non viene distribuito come backend. Un server statico generico può richiedere l’estensione `.html` durante l’anteprima; l’hosting GitHub Pages attuale è stato verificato direttamente.
 
 ## Controlli e pacchetto
 
@@ -17,65 +29,81 @@ npm run check
 npm run build
 ```
 
-Il controllo verifica sintassi JavaScript, navigazione, risorse locali, ancore, ID duplicati, testo alternativo, titoli univoci, metadati social, canonical, sitemap e JSON-LD. Il comando build ricrea `dist/` con le sole risorse pubbliche, incluso `.htaccess`, eliminando i vecchi file generati; non è necessario installare pacchetti. Caricare il contenuto di `dist/` nella cartella pubblica dell’hosting. La pubblicazione sul dominio esistente non è stata effettuata.
+Con l’anteprima attiva:
+
+```sh
+python3 scripts/check_http.py
+```
+
+I controlli verificano risorse, collegamenti e galleria nel sottopercorso, metadati univoci, canonical, sitemap, JSON-LD, transizioni, pagina 404 e i pacchetti generati per entrambi gli hosting, incluso un dominio Cloudflare alternativo. La build predefinita ricrea `dist/` per GitHub con le sole risorse pubbliche, incluso `.nojekyll`. Il generatore usa solo Node.js e nessun pacchetto esterno; Python è richiesto soltanto per i controlli locali e il server di anteprima. Per una pubblicazione manuale del pacchetto, usare il contenuto di `dist/` come radice del sito, mantenendo la struttura. Per la pubblicazione dal repository si possono utilizzare direttamente i file sorgente nella radice e la cartella `assets/`.
+
+L’aggiornamento dei file locali non modifica il sito pubblico finché non viene pubblicata la nuova revisione su GitHub Pages.
 
 ## Struttura
 
-- `index.html`: presentazione del maglificio e accesso ai percorsi principali.
-- `chisiamo.html`, `servizi.html`, `dalfiloallamaglia.html`, `gallery.html`, `spaccio.html`, `contatti.html`: pagine autonome con navigazione condivisa.
-- `styles.css`: layout responsive, stati focus, preferenza per movimento ridotto.
-- `script.js`: menu mobile, fasi espandibili, galleria con dialog nativo e focus ripristinato, anno.
-- `transition.js`: copertura con macchina da cucire animata durante i cambi pagina, senza framework o storage. La pagina corrente è indicata nella navigazione tramite `aria-current="page"`.
-- `assets/`: fotografie locali, logo della macchina da cucire e favicon SVG originali.
-- `crediti.html`: autori, fonti e licenze delle fotografie.
-- `privacy.html`: informazioni tecniche sulla navigazione, da integrare con i dati reali di hosting e trattamento email prima della messa online.
-- I file sorgente restano `.html`; navigazione, canonical e sitemap usano URL pubblici senza estensione. `.htaccess` gestisce la riscrittura su Apache/Aruba e i redirect 301 dai vecchi indirizzi.
-- `sitemap.xml`, `robots.txt`, metadati social, dati strutturati LocalBusiness, WebSite, WebPage e BreadcrumbList e pagina 404 non indicizzabile.
+- `index.html`: pagina iniziale.
+- `chisiamo.html`, `servizi.html`, `dalfiloallamaglia.html`, `gallery.html`, `spaccio.html`, `contatti.html`: pagine dedicate.
+- `styles.css`, `script.js`, `transition.js`: grafica, menu, galleria e transizioni.
+- `assets/`: fotografie locali, logo della macchina da cucire e favicon originali.
+- `crediti.html`: attribuzione ad Alvise Garberino, fonti e licenze.
+- `privacy.html`: informazioni tecniche sulla navigazione, da completare con i dati reali di hosting e gestione della posta prima della pubblicazione definitiva.
+- `sitemap.xml`, `robots.txt`: indicizzazione; la mappa HTML ridondante è stata rimossa.
+- `site.config.json`: profili GitHub e Cloudflare con i rispettivi indirizzi pubblici. I sorgenti mantengono il profilo `sourceTarget`; la build genera i riferimenti per la destinazione richiesta senza modificarli.
 
-## Immagini e licenze
+## Licenze e contenuti
 
-Tre fotografie di repertorio Pexels con licenza gratuita per uso commerciale; crediti e link nella pagina dedicata. Non sono fotografie dell’azienda né un catalogo di prodotti. Nessun marchio, volto riconoscibile o testimonianza inventata. Font di sistema: nessun file font distribuito e nessuna richiesta a Google Fonts. Logo con macchina da cucire, animazioni CSS e favicon creati per questo progetto. Non sono una riproduzione del marchio storico.
+Tre fotografie Pexels con licenza gratuita per uso commerciale, autori e fonti indicati nei crediti. Sono immagini di repertorio, non fotografie dell’azienda o un catalogo di prodotti. Font di sistema: nessun file font distribuito o richiesta a Google Fonts. Logo e favicon della macchina da cucire sono originali del progetto.
 
-## Contenuti
+Storia, lavorazioni, recapiti e orari derivano dal sito aziendale preesistente, consultato il 2 dicembre 2026. Non sono riproposti numeri potenzialmente superati su personale e volumi produttivi. Confermare gli orari con l’azienda. La privacy descrive il codice effettivo, senza cookie, storage, tracker o embed, ma richiede i dati reali del titolare su hosting e corrispondenza.
 
-Informazioni ricavate dal sito aziendale il 2 dicembre 2026:
+Le email e i numeri telefonici usano `mailto:` e `tel:`. Le indicazioni aprono Google Maps solo su richiesta. Nessun modulo simula invii o raccoglie dati.
 
-- https://www.maglificioselene.it/chisiamo.html
-- https://www.maglificioselene.it/servizi.html
-- https://www.maglificioselene.it/dalfiloallamaglia.html
-- https://www.maglificioselene.it/spaccio.html
-- https://www.maglificioselene.it/contatti.html
+## Migrazione a Cloudflare Pages
 
-Non sono riproposti numeri potenzialmente superati su personale e volumi produttivi. Orari e recapiti derivano dal sito esistente: prima della pubblicazione confermarli con l’azienda. La privacy descrive il codice effettivo (niente cookie, storage, tracker o embed) ma non può attestare i trattamenti dell’hosting e della posta ancora sconosciuti. Integrare fornitore, basi giuridiche, destinatari, trasferimenti e conservazione con il titolare. Riferimento informativo: https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en
+I percorsi relativi di CSS, immagini, script e pagine funzionano anche alla radice del dominio. La build specifica aggiorna tutti i riferimenti che devono essere assoluti: canonical, Open Graph, Twitter, URL e identificatori JSON-LD, sitemap, robots e risorse della pagina 404.
 
-Email e telefono usano `mailto:` e `tel:`; la mappa è un link esterno attivato dall’utente. Nessun modulo simula invii o raccoglie dati. Non sono implementati analytics o newsletter.
+```sh
+npm run build:github
+npm run build:cloudflare
+```
 
-## Pubblicazione
+Entrambi i comandi producono `dist/`, sostituendo l’output precedente. Il profilo GitHub usa `https://daelionstudio.github.io/maglificioselene/`; quello Cloudflare usa `https://www.maglificioselene.it/`, configurabili in `site.config.json`. I sorgenti pubblicati da GitHub restano invariati, quindi preparare Cloudflare non rompe il sito attuale.
 
-Il dominio canonico configurato è https://www.maglificioselene.it/. Configurare HTTPS e caricare anche il file nascosto `.htaccess` incluso in `dist/`. Le regole richiedono Apache con mod_rewrite e Override consentiti: gli URL senza estensione servono i file HTML con stato 200, gli accessi diretti `.html` reindirizzano con 301 e le pagine mancanti mantengono stato 404. Su hosting diversi replicare queste regole prima di pubblicare: togliere `.html` dalla sitemap da solo non rende gli URL raggiungibili. Il controllo pubblico del 2 dicembre 2026 ha rilevato HTTP 404 per `/servizi`; le nuove regole sono state preparate e verificate nell’anteprima locale, non installate sul dominio pubblico. Personalizzare canonical, Open Graph e sitemap se si cambia dominio. L’hosting di anteprima non deve essere indicizzato. Il sito pubblico attuale non è stato modificato.
+In Cloudflare Pages impostare:
 
-## Direzione visiva e transizioni
+- Framework: None.
+- Build command: `npm run build:cloudflare`.
+- Build output directory: `dist`.
+- Nessuna funzione server, Worker o regola Apache richiesta.
 
-La home presenta nome, luogo e attività del maglificio; le altre pagine hanno composizioni specifiche. Testi più diretti e meno slogan, palette sobria approvata, nessuna nuova risorsa con licenze a pagamento.
+Se il dominio finale sarà diverso, impostare la variabile di build `SITE_URL` con l’URL completo. In alternativa:
 
-Riferimenti consultati per direzione e comportamento, senza riutilizzarne codice, fotografie o marchi:
+```sh
+node scripts/build.mjs --target cloudflare --site-url https://nome-progetto.pages.dev/
+```
 
-- https://visegarbe.github.io/hendrixbar/index.html — copertura a schermo intero con simbolo centrale durante la navigazione.
-- https://www.beby.it/en/ — enfasi su fasi di lavorazione e storia aziendale.
-- https://www.gianangeli.net/ — presentazione concreta delle attività di un maglificio.
+Non serve modificare a mano i file HTML. La build Cloudflare omette `.nojekyll`. `404.html` è mantenuta per gli indirizzi inesistenti e gli URL `.html` sono gestiti dalla normalizzazione nativa di Cloudflare Pages. Non è introdotto un fallback che trasformi tutti gli errori in risposte 200.
 
-Il click su un link interno verso un’altra pagina mostra per 520 ms il logo centrale su fondo blu profondo. La pagina di destinazione mantiene brevemente la copertura e la dissolve. Ago e volantino sono animati solo durante il passaggio. I link esterni, email, telefono, ancore, download e click modificati mantengono il comportamento nativo. Nessuna richiesta viene inviata da JavaScript e non vengono salvati cookie o dati di navigazione. Con `prefers-reduced-motion` la transizione è disattivata. Senza JavaScript tutte le pagine e il menu restano raggiungibili. Il ripristino da cache avanti/indietro rimuove la copertura in modo esplicito; un timeout nel documento evita blocchi se lo script principale non si carica.
+Per verificare localmente l’output Cloudflare, lasciando attiva l’anteprima GitHub sulla porta 4173:
 
-## Controllo HTTP
+```sh
+npm run dev:cloudflare
+python3 scripts/check_http.py http://127.0.0.1:4174/
+python3 scripts/check_site.py --directory dist --target cloudflare
+```
 
-Con l’anteprima avviata, eseguire `python3 scripts/check_http.py` per verificare URL canonici, redirect 301, pagina di errore e risorse. L’audit del sito pubblico dopo la pubblicazione resta necessario: l’anteprima riproduce le regole ma non è il server Apache del provider.
+L’anteprima Cloudflare si apre su http://127.0.0.1:4174/ . Se si utilizza un URL personalizzato, passarlo anche al controllo con `--site-url`. Il deploy e il collegamento del dominio sull’account Cloudflare restano operazioni separate, da effettuare al momento della migrazione.
 
-## SEO
+Riferimenti: https://developers.cloudflare.com/pages/configuration/serving-pages/ e https://developers.cloudflare.com/pages/framework-guides/deploy-anything/
 
-Titoli e descrizioni specifici per pagina; URL canonici, link interni e sitemap senza `.html`; Open Graph e Twitter Card coerenti; dati strutturati LocalBusiness con dati aziendali verificati, WebSite, tipi di pagina e breadcrumb. Nessun dato inventato su recensioni, coordinate o orari correnti. La pagina 404 ha `noindex, follow`, nessun canonical e deve essere servita con codice HTTP 404. `mappasito.html` è stata rimossa perché duplicava la navigazione e non aveva collegamenti in ingresso; la sitemap XML rimane.
+## SEO e responsive
 
-Riferimenti tecnici: https://developers.google.com/search/docs/appearance/structured-data/organization e https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+Titoli e descrizioni specifici, Open Graph e Twitter Card, dati strutturati LocalBusiness, WebSite, WebPage e breadcrumb. Canonical e sitemap senza `.html`, riferiti all’indirizzo GitHub Pages attuale. La pagina 404 ha `noindex, follow`, nessun canonical e viene restituita con stato 404 per gli indirizzi mancanti. Non vengono inventati recensioni, coordinate o orari correnti.
 
-## Verifica responsive
+Controllate le dieci pagine a 320, 390, 560, 768, 801, 1024, 1440, 1920 e 2560 CSS pixel. Il menu scorre su schermi bassi e in orizzontale; menu e footer hanno aree cliccabili di almeno 44 px. La scala tipografica ridotta del 10% è mantenuta. I controlli nel browser di anteprima non equivalgono a una certificazione su tutti i dispositivi fisici.
 
-Controllate tutte le 10 pagine a 320, 390, 560, 768, 801, 1024, 1440, 1920 e 2560 CSS pixel: nessuna eccedenza orizzontale nei contenuti verificati. Controllato separatamente il menu a 640 × 320: il pannello ora resta entro l’altezza disponibile e scorre fino all’ultima voce. Migliorate le aree cliccabili di menu e footer, la gestione delle parole lunghe e la gerarchia di orari e reparti. La scala tipografica ridotta del 10% è mantenuta. Questi controlli sul browser di anteprima non equivalgono a una certificazione su ogni dispositivo fisico o versione di browser.
+## Transizioni
+
+I collegamenti interni rimangono link HTML nativi. Durante il passaggio compare la macchina da cucire, con ago e volantino animati. Click modificati, link esterni, email e telefono mantengono il comportamento nativo. Nessuna memorizzazione dei dati di navigazione. Con `prefers-reduced-motion` la transizione è disattivata; senza JavaScript pagine e menu restano accessibili. Il ripristino avanti/indietro rimuove esplicitamente la copertura.
+
+Riferimenti visivi consultati: Hendrix Bar, Maglificio Beby e Gianangeli. Non sono stati riutilizzati codice, immagini o marchi di questi siti.

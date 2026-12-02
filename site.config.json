@@ -1,0 +1,12 @@
+{
+  "sourceTarget": "github",
+  "defaultTarget": "github",
+  "targets": {
+    "github": {
+      "url": "https://daelionstudio.github.io/maglificioselene/"
+    },
+    "cloudflare": {
+      "url": "https://www.maglificioselene.it/"
+    }
+  }
+}

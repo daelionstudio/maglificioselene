@@ -3,10 +3,20 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 import json
+import argparse
 import xml.etree.ElementTree as ET
 
-ROOT = Path(__file__).resolve().parents[1]
-BASE = 'https://www.maglificioselene.it/'
+PROJECT = Path(__file__).resolve().parents[1]
+CONFIG = json.loads((PROJECT/'site.config.json').read_text())
+parser = argparse.ArgumentParser()
+parser.add_argument('--directory', type=Path, default=PROJECT)
+parser.add_argument('--target', choices=CONFIG['targets'], default=CONFIG['sourceTarget'])
+parser.add_argument('--site-url')
+args = parser.parse_args()
+ROOT = args.directory.resolve()
+BASE = args.site_url or CONFIG['targets'][args.target]['url']
+if not BASE.endswith('/'): BASE += '/'
+PREFIX = urlsplit(BASE).path
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__(convert_charrefs=True)
@@ -45,7 +55,12 @@ class Page(HTMLParser):
 
 def local_target(path, ref):
     parsed = urlsplit(ref)
-    target = (ROOT / unquote(parsed.path).lstrip('/')) if parsed.path.startswith('/') else (path.parent / unquote(parsed.path or path.name))
+    if parsed.path.startswith('/'):
+        if not parsed.path.startswith(PREFIX):
+            raise ValueError('Percorso fuori dal progetto GitHub Pages: ' + ref)
+        target = ROOT / unquote(parsed.path[len(PREFIX):])
+    else:
+        target = path.parent / unquote(parsed.path or path.name)
     if target.is_dir(): target /= 'index.html'
     elif not target.exists() and not target.suffix: target = target.with_suffix('.html')
     return target.resolve(), parsed.fragment
@@ -56,7 +71,10 @@ for path, page in pages.items():
     for ref in page.refs:
         url = urlsplit(ref)
         if url.scheme or url.netloc: continue
-        target, fragment = local_target(path, ref)
+        try: target, fragment = local_target(path, ref)
+        except ValueError as error:
+            page.errors.append(str(error))
+            continue
         if not target.exists(): page.errors.append('Risorsa mancante: ' + ref)
         elif fragment and target in pages and unquote(fragment) not in pages[target].ids:
             page.errors.append('Ancora mancante: ' + ref)
@@ -84,4 +102,6 @@ if len(urls) != len(set(urls)) or set(urls) != expected: errors.append('Sitemap 
 if any('.html' in u for u in urls): errors.append('Estensioni HTML nella sitemap')
 if (ROOT/'mappasito.html').exists(): errors.append('Mappa HTML obsoleta ancora presente')
 if errors: raise SystemExit('\n'.join(errors))
-print(f'OK: {len(pages)} pagine, link, metadati univoci, canonical, sitemap e JSON-LD.')
+if args.target == 'github' and not (ROOT/'.nojekyll').exists(): raise SystemExit('Manca .nojekyll per GitHub Pages')
+if 'Sitemap: ' + BASE + 'sitemap.xml' not in (ROOT/'robots.txt').read_text(): raise SystemExit('robots.txt non coerente con il dominio')
+print(f'OK [{args.target}]: {len(pages)} pagine, percorsi, metadati, canonical, sitemap e JSON-LD.')
