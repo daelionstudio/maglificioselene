@@ -12,16 +12,20 @@
     clearTimeout(navigationTimer);
     clearTimeout(arrivalTimer);
     leaving = false;
-    root.classList.remove("page-leaving", "page-arriving");
+    root.classList.remove(
+      "page-transition-active",
+      "page-leaving",
+      "page-arriving",
+    );
   }
 
   if (root.classList.contains("page-arriving")) {
     if (reducedMotion.matches) resetTransition();
     else
-      arrivalTimer = setTimeout(
-        () => root.classList.remove("page-arriving"),
-        380,
-      );
+      arrivalTimer = setTimeout(() => {
+        root.classList.remove("page-arriving");
+        root.classList.remove("page-transition-active");
+      }, 380);
   }
 
   document.addEventListener("click", (event) => {
@@ -68,7 +72,7 @@
     leaving = true;
     clearTimeout(arrivalTimer);
     root.classList.remove("page-arriving");
-    root.classList.add("page-leaving");
+    root.classList.add("page-transition-active", "page-leaving");
     navigationTimer = setTimeout(() => location.assign(destination.href), 520);
   });
 

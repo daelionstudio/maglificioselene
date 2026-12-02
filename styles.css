@@ -1923,8 +1923,7 @@ body:not(.home-page):not(.info-page) main > .section {
     opacity 0.28s ease,
     visibility 0s 0.28s;
 }
-.page-leaving .page-transition,
-.page-arriving .page-transition {
+.page-transition-active .page-transition {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
@@ -1939,14 +1938,14 @@ body:not(.home-page):not(.info-page) main > .section {
   transform: translateY(8px);
   transition: transform 0.35s ease;
 }
-.page-leaving .transition-mark,
-.page-arriving .transition-mark {
+.page-transition-active .transition-mark {
   transform: translateY(0);
 }
 .transition-mark > .sewing-machine {
   width: 154px;
   height: 108px;
   --machine-detail: #c59b83;
+  --sew-cycle: 1.2s;
 }
 .transition-mark > span:not(.transition-stitch) {
   font-family: var(--serif);
@@ -1967,29 +1966,25 @@ body:not(.home-page):not(.info-page) main > .section {
   border-top: 1px dashed #c59b83;
   transform-origin: left;
 }
-.page-leaving .transition-stitch,
-.page-arriving .transition-stitch {
-  animation: sew-line 0.8s ease-in-out infinite alternate;
+.page-transition-active .transition-stitch {
+  animation: sew-line var(--sew-cycle) ease-in-out infinite alternate;
 }
-.page-leaving .transition-mark .machine-wheel,
-.page-arriving .transition-mark .machine-wheel {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: sew-wheel 0.36s linear infinite;
+.page-transition-active .transition-mark .machine-wheel {
+  transform-origin: 122px 43px;
+  animation: sew-wheel var(--sew-cycle) linear infinite;
+  will-change: transform;
 }
-.page-leaving .transition-mark .machine-needle,
-.page-arriving .transition-mark .machine-needle {
-  animation: sew-needle 0.36s ease-in-out infinite;
+.page-transition-active .transition-mark .machine-needle {
+  animation: sew-needle var(--sew-cycle) ease-in-out infinite;
+  will-change: transform;
+}
+.page-transition-active .transition-mark .machine-thread {
+  animation: sew-feed var(--sew-cycle) linear infinite;
 }
 @keyframes sew-wheel {
   to {
     transform: rotate(360deg);
   }
-}
-/* Feed the fabric only while the needle is raised. */
-.page-leaving .transition-mark .machine-thread,
-.page-arriving .transition-mark .machine-thread {
-  animation: sew-feed 0.36s linear infinite;
 }
 @keyframes sew-needle {
   0%,
@@ -1997,15 +1992,12 @@ body:not(.home-page):not(.info-page) main > .section {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(5px);
+    transform: translateY(4px);
   }
 }
 @keyframes sew-feed {
   0%,
-  15% {
-    stroke-dashoffset: 0;
-  }
-  80% {
+  55% {
     stroke-dashoffset: 0;
   }
   100% {
